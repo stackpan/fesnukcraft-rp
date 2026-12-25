@@ -300,6 +300,9 @@
     "item.dnt.chart.village_swamp": "Swamp Village Chart",
     "item.dnt.chart.village_taiga": "Taiga Village Chart",
     "item.dnt.chart.witch_villa": "Witch Villa Chart",
+	"item.dnt.chart.dappled_witch_hut": "Dappled Witch Hut Chart",
+	"item.dnt.chart.swamp_hut": "Swamp Hut Chart",
+	"item.dnt.chart.igloo": "Igloo Chart",
 
     "item.dnt.filled_map.any_tavern": "Tavern Map",
     "item.dnt.filled_map.any_village": "Village Map",
@@ -376,6 +379,9 @@
     "item.dnt.filled_map.village_jungle": "Jungle Village Map",
     "item.dnt.filled_map.village_swamp": "Swamp Village Map",
     "item.dnt.filled_map.witch_villa": "Witch Villa Map",
+	"item.dnt.filled_map.dappled_witch_hut": "Dappled Witch Hut Map",
+	"item.dnt.filled_map.swamp_hut": "Swamp Hut Map",
+	"item.dnt.filled_map.igloo": "Igloo Map",
 
     "search_structure.dnt.function_unknown": "No Minecraft or DnT Structure here...",
 
@@ -529,6 +535,7 @@
     "structure.dnt.well_swamp": "Swamp Well",
     "structure.dnt.wild_ruin": "Wild Ruin",
     "structure.dnt.witch_villa": "Witch Villa",
+	"structure.dnt.dappled_witch_hut": "Dappled Witch Hut",
 
     "structure.nova_structures.badlands_miner_outpost": "Badlands Miner Outpost",
     "structure.nova_structures.bogged_camp": "Bogged Camp",
@@ -679,5 +686,6 @@
     "structure.nova_structures.well_spruce": "Spruce Well",
     "structure.nova_structures.well_swamp": "Swamp Well",
     "structure.nova_structures.wild_ruin": "Wild Ruin",
-    "structure.nova_structures.witch_villa": "Witch Villa"
+    "structure.nova_structures.witch_villa": "Witch Villa",
+	"structure.nova_structures.dappled_witch_hut": "Dappled Witch Hut"
 }

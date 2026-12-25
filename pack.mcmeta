@@ -1,7 +1,7 @@
 {
   "pack": {
-    "description": "FesnukCraft Essentials 1.26.3-2",
-    "min_format": [75],
-    "max_format": [97]
+    "description": "FesnukCraft Essentials (season 1, for 26.4.x, revision 0)",
+    "min_format": [104],
+    "max_format": [104]
   }
 }
